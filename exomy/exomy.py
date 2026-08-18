@@ -34,23 +34,38 @@ def find_gamepad():
 
 
 
+
 # ================================
 # CAMERA & FLASK SETUP (Script 2)
 # ================================
 app = Flask(__name__)
-picam2 = Picamera2()
-picam2.configure(picam2.create_preview_configuration(main={"size": (1920, 1080)}))
-picam2.start()
+
+# Safely initialize the camera
+picam2 = None
+try:
+    picam2 = Picamera2()
+    picam2.configure(picam2.create_preview_configuration(main={"size": (1920, 1080)}))
+    picam2.start()
+    print("📷 Camera initialized successfully.")
+except Exception as e:
+    print(f"⚠️ Camera initialization failed: {e}. Continuing without camera.")
+    picam2 = None
 
 def gen_frames():
+    if picam2 is None:
+        return
     while True:
-        frame = picam2.capture_array()
-        # Correct the color order
-        frame = cv2.cvtColor(frame, cv2.COLOR_RGB2BGR)
-        ret, buffer = cv2.imencode('.jpg', frame)
-        frame = buffer.tobytes()
-        yield (b'--frame\r\n'
-               b'Content-Type: image/jpeg\r\n\r\n' + frame + b'\r\n')
+        try:
+            frame = picam2.capture_array()
+            # Correct the color order
+            frame = cv2.cvtColor(frame, cv2.COLOR_RGB2BGR)
+            ret, buffer = cv2.imencode('.jpg', frame)
+            frame = buffer.tobytes()
+            yield (b'--frame\r\n'
+                   b'Content-Type: image/jpeg\r\n\r\n' + frame + b'\r\n')
+        except Exception as e:
+            print(f"⚠️ Frame capture failed: {e}")
+            break
 
 @app.route('/')
 def index():
