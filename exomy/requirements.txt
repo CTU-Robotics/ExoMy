@@ -1,0 +1,17 @@
+# Robot control + camera stream (Raspberry Pi)
+#
+# NOTE: picamera2 depends on libcamera, which can't be pip-installed.
+# Install it system-wide first:
+#   sudo apt install -y python3-picamera2 python3-libcamera
+# then create the venv with access to system packages:
+#   python3 -m venv --system-site-packages venv
+#   source venv/bin/activate
+#   pip install -r requirements.txt
+
+flask>=2.2
+evdev>=1.6
+smbus>=1.1          # provides `import smbus` (alternative: apt install python3-smbus)
+opencv-python-headless>=4.8
+numpy<2             # keeps OpenCV compatible with the apt-installed picamera2/simplejpeg
+
+# picamera2        # install via apt (see above), not pip
