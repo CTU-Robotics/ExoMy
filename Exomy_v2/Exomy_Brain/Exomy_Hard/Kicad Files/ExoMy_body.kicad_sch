@@ -1,0 +1,170 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "a3330866-7a84-498b-a40b-139cdb846834")
+	(paper "A4")
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 138.43 68.58) (xy 173.99 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54a1afcd-4400-4661-b941-d99861747897")
+	)
+	(sheet
+		(at 19.685 50.165)
+		(size 33.655 20.955)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "0320f633-95c8-4b85-b4e4-864f3bd5b6df")
+		(property "Sheetname" "Motor Driver"
+			(at 19.685 49.4534 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "motor_driver.kicad_sch"
+			(at 19.685 71.7046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ExoMy_body"
+				(path "/a3330866-7a84-498b-a40b-139cdb846834"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 105.41 55.88)
+		(size 33.02 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "8d7c97ba-7c57-424d-9e0f-85397fb7aaf9")
+		(property "Sheetname" "ESP32 MCU + ext conn"
+			(at 105.41 55.1684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ESP32_MCU.kicad_sch"
+			(at 105.41 79.9596 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "BUZZER" input
+			(at 138.43 68.58 0)
+			(uuid "0f4c03f9-a726-4ec0-9c1c-d59331878d44")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "ExoMy_body"
+				(path "/a3330866-7a84-498b-a40b-139cdb846834"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 173.99 56.515)
+		(size 33.02 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "f5ad85cd-859b-4848-b7c8-08b434183bf2")
+		(property "Sheetname" "Power management"
+			(at 173.99 55.8034 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pwr.kicad_sch"
+			(at 173.99 81.2296 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "BUZZER" input
+			(at 173.99 68.58 180)
+			(uuid "ea0960e2-aeba-4491-abbd-57add9a4f9f1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ExoMy_body"
+				(path "/a3330866-7a84-498b-a40b-139cdb846834"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

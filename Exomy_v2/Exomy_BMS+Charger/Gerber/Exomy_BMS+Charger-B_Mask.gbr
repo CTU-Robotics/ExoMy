@@ -1,0 +1,85 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.7-10.0.7~ubuntu24.04.1*%
+%TF.CreationDate,2026-10-27T22:44:53+01:00*%
+%TF.ProjectId,Exomy_BMS+Charger,45786f6d-795f-4424-9d53-2b4368617267,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Soldermask,Bot*%
+%TF.FilePolarity,Negative*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.7-10.0.7~ubuntu24.04.1) date 2026-10-27 22:44:53*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+G04 Aperture macros list*
+%AMRoundRect*
+0 Rectangle with rounded corners*
+0 $1 Rounding radius*
+0 $2 $3 $4 $5 $6 $7 $8 $9 X,Y pos of 4 corners*
+0 Add a 4 corners polygon primitive as box body*
+4,1,4,$2,$3,$4,$5,$6,$7,$8,$9,$2,$3,0*
+0 Add four circle primitives for the rounded corners*
+1,1,$1+$1,$2,$3*
+1,1,$1+$1,$4,$5*
+1,1,$1+$1,$6,$7*
+1,1,$1+$1,$8,$9*
+0 Add four rect primitives between the rounded corners*
+20,1,$1+$1,$2,$3,$4,$5,0*
+20,1,$1+$1,$4,$5,$6,$7,0*
+20,1,$1+$1,$6,$7,$8,$9,0*
+20,1,$1+$1,$8,$9,$2,$3,0*%
+G04 Aperture macros list end*
+%ADD10C,2.000000*%
+%ADD11C,0.650000*%
+%ADD12R,1.700000X1.700000*%
+%ADD13C,1.700000*%
+%ADD14R,3.000000X2.000000*%
+%ADD15RoundRect,1.025000X-1.025000X1.025000X-1.025000X-1.025000X1.025000X-1.025000X1.025000X1.025000X0*%
+%ADD16C,4.100000*%
+G04 APERTURE END LIST*
+D10*
+%TO.C,TP15*%
+X123550000Y-107050000D03*
+%TD*%
+%TO.C,TP5*%
+X117925000Y-42425000D03*
+%TD*%
+D11*
+%TO.C,J1*%
+X112198750Y-65983750D03*
+X112198750Y-71763750D03*
+%TD*%
+D12*
+%TO.C,J2*%
+X127125000Y-55100000D03*
+D13*
+X127125000Y-57640000D03*
+X127125000Y-60180000D03*
+%TD*%
+D10*
+%TO.C,TP4*%
+X110425000Y-42425000D03*
+%TD*%
+D14*
+%TO.C,J7*%
+X140000000Y-53750000D03*
+X140000000Y-67250000D03*
+D15*
+X134000000Y-64100000D03*
+D16*
+X134000000Y-56900000D03*
+%TD*%
+D10*
+%TO.C,TP16*%
+X132825000Y-107100000D03*
+%TD*%
+%TO.C,TP3*%
+X121675000Y-42400000D03*
+%TD*%
+%TO.C,TP14*%
+X128200000Y-107125000D03*
+%TD*%
+%TO.C,TP1*%
+X114175000Y-42425000D03*
+%TD*%
+M02*
